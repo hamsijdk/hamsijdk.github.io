@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamisi | Hoş Geldiniz</title>
+    <style>
+        /* Modern ve Karanlık Tema Ayarları */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+            background: #1e293b;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #38bdf8;
+            margin-bottom: 1rem;
+        }
+
+        h1 { margin: 10px 0; font-size: 24px; }
+        p { color: #94a3b8; margin-bottom: 25px; }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            background: #334155;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .link-card:hover {
+            background: #38bdf8;
+            color: #0f172a;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Profil Resmi (İstersen bir link koyabilirsin) -->
+        <img src="https://via.placeholder.com/100" alt="Profil" class="profile-img">
+        
+        <h1>Hamisi</h1>
+        <p>Geliştirici & Tasarımcı</p>
+
+        <div class="links">
+            <a href="#" class="link-card">Minecraft Sunucum</a>
+            <a href="#" class="link-card">Roblox Projelerim</a>
+            <a href="#" class="link-card">Discord Adresim</a>
+            <a href="https://github.com/kullaniciadin" class="link-card">GitHub Sayfam</a>
+        </div>
+
+        <div class="footer">
+            © 2026 Hamisi tarafından oluşturuldu
+        </div>
+    </div>
+
+</body>
+</html>
